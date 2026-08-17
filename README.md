@@ -1,16 +1,21 @@
-# React + Vite
+# PubliService
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+PubliService est une application React (Vite) pour la gestion des publications, assemblées, publieurs et stocks, avec Supabase comme backend et un mode hors ligne (PWA).
 
-Currently, two official plugins are available:
+## Démarrage
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```bash
+npm install
+npm run dev
+```
 
-## React Compiler
+## Scripts disponibles
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- `npm run dev` — lance le serveur de développement Vite
+- `npm run build` — génère le build de production
+- `npm run preview` — prévisualise le build de production
+- `npm run lint` — exécute ESLint sur le projet
 
-## Expanding the ESLint configuration
+## Documentation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Pour les instructions d'installation détaillées et l'historique des mises à jour, voir [INSTALLATION.txt](INSTALLATION.txt) et [README.txt](README.txt).
